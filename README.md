@@ -7,4 +7,9 @@ My first prayer.
 
 Amen.
 
-Background Music: Ivory - Light by Golden Cats
+Background Music: 
+1. Ivory - Light by Golden Cats
+2. One by BigXThaPlug
+3. Purple rain by Prince
+
+Read `NOTES.md` to see my findings.
