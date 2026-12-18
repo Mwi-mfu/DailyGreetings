@@ -7,7 +7,6 @@ int main ()
     time_t now;
     time(&now);
 
-    clock = localtime(&now);
 
     printf("The computer thinks it's %ld\n", now);
     printf("%s", ctime(&now));
