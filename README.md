@@ -1,5 +1,6 @@
 # Daily Greetings
-This shall be my first step into this church I've built.
+This shall be my first step into this church I've built. Directed by the book titled *Tiny C Projects*. That book also motivated me to walk this path.
+
 
 My first prayer.
 
@@ -8,7 +9,7 @@ My first prayer.
 Amen.
 
 ### Journal
-I stepped out of the temple for a while to arrange my worldly affairs. I have put them in order to allow for a more pure and devouted worship.
+I stepped out of the temple for a while to arrange my worldly affairs. I have put them in order to allow for a more pure and devout worship.
 
 
 Background Music: 
